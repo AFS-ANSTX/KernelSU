@@ -2,21 +2,63 @@
 <animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:drawable="@drawable/ic_logo_vector">
     <target
-        android:name="outline_a_horizontal"
-        android:animation="@animator/anim_outline_horizontal" />
+        android:name="p1"
+        android:animation="@animator/anim_body" />
     <target
-        android:name="outline_a_vertical"
-        android:animation="@animator/anim_outline_vertical" />
+        android:name="p3"
+        android:animation="@animator/anim_flipper" />
     <target
-        android:name="outline_b_horizontal"
-        android:animation="@animator/anim_outline_horizontal" />
+        android:name="p4"
+        android:animation="@animator/anim_flipper" />
     <target
-        android:name="outline_b_vertical"
-        android:animation="@animator/anim_outline_vertical" />
+        android:name="p2"
+        android:animation="@animator/anim_belly" />
     <target
-        android:name="square_a"
-        android:animation="@animator/anim_square_path" />
+        android:name="p5"
+        android:animation="@animator/anim_beak" />
     <target
-        android:name="square_b"
-        android:animation="@animator/anim_square_path_rev" />
+        android:name="p6"
+        android:animation="@animator/anim_eye" />
+    <target
+        android:name="p7"
+        android:animation="@animator/anim_eye" />
+    <target
+        android:name="p8"
+        android:animation="@animator/anim_pupil" />
+    <target
+        android:name="p9"
+        android:animation="@animator/anim_pupil" />
+    <target
+        android:name="t1"
+        android:animation="@animator/anim_text1" />
+    <target
+        android:name="t2"
+        android:animation="@animator/anim_text2" />
+    <target
+        android:name="t3"
+        android:animation="@animator/anim_text3" />
+    <target
+        android:name="t4"
+        android:animation="@animator/anim_text4" />
+    <target
+        android:name="t5"
+        android:animation="@animator/anim_text5" />
+    <target
+        android:name="t6"
+        android:animation="@animator/anim_text6" />
+    <target
+        android:name="t7"
+        android:animation="@animator/anim_text7" />
+    <target
+        android:name="t8"
+        android:animation="@animator/anim_text8" />
+    <target
+        android:name="t9"
+        android:animation="@animator/anim_text9" />
+    <target
+        android:name="t10"
+        android:animation="@animator/anim_text10" />
+    <target
+        android:name="t11"
+        android:animation="@animator/anim_text11" />
 </animated-vector>
