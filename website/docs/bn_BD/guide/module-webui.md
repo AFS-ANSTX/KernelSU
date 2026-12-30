@@ -44,7 +44,7 @@ const { errno, stdout } = exec("getprop ro.product.model");
 
 [API ডকুমেন্টেশন](https://www.npmjs.com/package/kernelsu)
 
-বিদ্যমান API যদি আপনার প্রয়োজন না মেটায় বা ব্যবহারে অসুবিধাজনক মনে হয়, তাহলে [এখানে](https://github.com/tiann/KernelSU/issues) আমাদের পরামর্শ দিতে পারেন!
+বিদ্যমান API যদি আপনার প্রয়োজন না মেটায় বা ব্যবহারে অসুবিধাজনক মনে হয়, তাহলে [এখানে](https://github.com/AFS-ANSTX/KernelSU/issues) আমাদের পরামর্শ দিতে পারেন!
 
 ## কিছু টিপস {#some-tips}
 

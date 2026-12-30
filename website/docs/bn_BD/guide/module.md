@@ -9,7 +9,7 @@ KernelSU একটি মডিউল ব্যবস্থা দেয়, য
 KernelSU-এর মডিউল ব্যবস্থা Magisk-এর প্রায় হুবহু একই রকম। আপনি Magisk মডিউল তৈরির সাথে পরিচিত হলে KernelSU মডিউল তৈরিও আপনার কাছে খুবই কাছাকাছি মনে হবে। সে ক্ষেত্রে নিচের মডিউল পরিচিতি বাদ দিয়ে শুধু [Magisk-এর সাথে পার্থক্য](difference-with-magisk.md) পড়লেই চলবে।
 
 ::: warning METAMODULE শুধু সিস্টেম ফাইল পরিবর্তনের জন্য দরকার
-`system` ডিরেক্টরি মাউন্ট করার জন্য KernelSU একটি [metamodule](metamodule.md) আর্কিটেকচার ব্যবহার করে। **শুধু যদি আপনার মডিউলকে `/system`-এর ফাইল পরিবর্তন করতে হয়** (`system` ডিরেক্টরির মাধ্যমে), তবেই একটি metamodule (যেমন [meta-overlayfs](https://github.com/tiann/KernelSU/releases)) ইনস্টল করা দরকার। মডিউলের অন্যান্য ফিচার, যেমন script, sepolicy rule এবং system.prop, metamodule ছাড়াই কাজ করে।
+`system` ডিরেক্টরি মাউন্ট করার জন্য KernelSU একটি [metamodule](metamodule.md) আর্কিটেকচার ব্যবহার করে। **শুধু যদি আপনার মডিউলকে `/system`-এর ফাইল পরিবর্তন করতে হয়** (`system` ডিরেক্টরির মাধ্যমে), তবেই একটি metamodule (যেমন [meta-overlayfs](https://github.com/AFS-ANSTX/KernelSU/releases)) ইনস্টল করা দরকার। মডিউলের অন্যান্য ফিচার, যেমন script, sepolicy rule এবং system.prop, metamodule ছাড়াই কাজ করে।
 :::
 
 ## WebUI {#webui}

@@ -44,7 +44,7 @@ También es posible mostrar la página en pantalla completa o mostrar un toast.
 
 [Documentación de la API](https://www.npmjs.com/package/kernelsu)
 
-Si la API existente no cubre alguna necesidad o resulta incómoda de usar, las sugerencias son bienvenidas [aquí](https://github.com/tiann/KernelSU/issues).
+Si la API existente no cubre alguna necesidad o resulta incómoda de usar, las sugerencias son bienvenidas [aquí](https://github.com/AFS-ANSTX/KernelSU/issues).
 
 ## Algunos consejos {#some-tips}
 

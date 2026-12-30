@@ -64,15 +64,15 @@ Kernel সফলভাবে build করতে পারলে KernelSU-এর 
 ::: code-group
 
 ```sh[সর্বশেষ tag (stable)]
-curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -
+curl -LSs "https://raw.githubusercontent.com/AFS-ANSTX/KernelSU/main/kernel/setup.sh" | bash -
 ```
 
 ```sh[main branch (dev)]
-curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -s main
+curl -LSs "https://raw.githubusercontent.com/AFS-ANSTX/KernelSU/main/kernel/setup.sh" | bash -s main
 ```
 
 ```sh[নির্দিষ্ট tag (যেমন v0.5.2)]
-curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -s v0.5.2
+curl -LSs "https://raw.githubusercontent.com/AFS-ANSTX/KernelSU/main/kernel/setup.sh" | bash -s v0.5.2
 ```
 
 :::

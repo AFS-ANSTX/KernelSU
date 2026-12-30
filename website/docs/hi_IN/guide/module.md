@@ -9,7 +9,7 @@ KernelSU एक मॉड्यूल मैकेनिज़्म देत�
 KernelSU का मॉड्यूल मैकेनिज़्म लगभग Magisk जैसा ही है। अगर आप Magisk मॉड्यूल डेवलपमेंट से परिचित हैं, तो KernelSU मॉड्यूल डेवलप करना काफ़ी मिलता-जुलता है। आप नीचे दिया गया मॉड्यूल का परिचय छोड़कर सीधे [Magisk से अंतर](difference-with-magisk.md) पढ़ सकते हैं।
 
 ::: warning METAMODULE सिर्फ़ सिस्टम फ़ाइलों में बदलाव के लिए ज़रूरी है
-KernelSU `system` डायरेक्टरी को माउंट करने के लिए [metamodule](metamodule.md) आर्किटेक्चर इस्तेमाल करता है। **सिर्फ़ तब, जब आपके मॉड्यूल को `/system` की फ़ाइलों में बदलाव करना हो** (`system` डायरेक्टरी के ज़रिए), आपको कोई metamodule (जैसे [meta-overlayfs](https://github.com/tiann/KernelSU/releases)) इंस्टॉल करना होगा। मॉड्यूल के बाक़ी फ़ीचर, जैसे स्क्रिप्ट, sepolicy नियम और system.prop, metamodule के बिना भी काम करते हैं।
+KernelSU `system` डायरेक्टरी को माउंट करने के लिए [metamodule](metamodule.md) आर्किटेक्चर इस्तेमाल करता है। **सिर्फ़ तब, जब आपके मॉड्यूल को `/system` की फ़ाइलों में बदलाव करना हो** (`system` डायरेक्टरी के ज़रिए), आपको कोई metamodule (जैसे [meta-overlayfs](https://github.com/AFS-ANSTX/KernelSU/releases)) इंस्टॉल करना होगा। मॉड्यूल के बाक़ी फ़ीचर, जैसे स्क्रिप्ट, sepolicy नियम और system.prop, metamodule के बिना भी काम करते हैं।
 :::
 
 ## WebUI {#webui}

@@ -9,7 +9,7 @@ KernelSU ofrece un mecanismo de módulos que permite modificar el directorio del
 El mecanismo de módulos de KernelSU es casi idéntico al de Magisk. Si ya conoces el desarrollo de módulos para Magisk, desarrollar módulos para KernelSU es muy parecido. Puedes saltarte la introducción a los módulos que sigue y leer únicamente [Diferencias con Magisk](difference-with-magisk.md).
 
 ::: warning EL METAMÓDULO SOLO ES NECESARIO PARA MODIFICAR ARCHIVOS DEL SISTEMA
-KernelSU usa una arquitectura de [metamódulos](metamodule.md) para montar el directorio `system`. **Solo si tu módulo necesita modificar archivos de `/system`** (mediante el directorio `system`) tendrás que instalar un metamódulo (como [meta-overlayfs](https://github.com/tiann/KernelSU/releases)). Las demás funciones de los módulos, como los scripts, las reglas de sepolicy y system.prop, funcionan sin un metamódulo.
+KernelSU usa una arquitectura de [metamódulos](metamodule.md) para montar el directorio `system`. **Solo si tu módulo necesita modificar archivos de `/system`** (mediante el directorio `system`) tendrás que instalar un metamódulo (como [meta-overlayfs](https://github.com/AFS-ANSTX/KernelSU/releases)). Las demás funciones de los módulos, como los scripts, las reglas de sepolicy y system.prop, funcionan sin un metamódulo.
 :::
 
 ## WebUI {#webui}

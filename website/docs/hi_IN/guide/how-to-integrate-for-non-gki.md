@@ -27,11 +27,11 @@ KernelSU अपने kernel hook के लिए kprobe का इस्ते
 सबसे पहले, KernelSU को अपने kernel source tree में जोड़ें:
 
 ```sh
-curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -s v0.9.5
+curl -LSs "https://raw.githubusercontent.com/AFS-ANSTX/KernelSU/main/kernel/setup.sh" | bash -s v0.9.5
 ```
 
 ::: info
-[KernelSU 1.0 और उसके बाद के वर्शन अब non-GKI kernel को सपोर्ट नहीं करते](https://github.com/tiann/KernelSU/issues/1705)। आख़िरी सपोर्टेड वर्शन `v0.9.5` है, इसलिए सही वर्शन इस्तेमाल करना न भूलें।
+[KernelSU 1.0 और उसके बाद के वर्शन अब non-GKI kernel को सपोर्ट नहीं करते](https://github.com/AFS-ANSTX/KernelSU/issues/1705)। आख़िरी सपोर्टेड वर्शन `v0.9.5` है, इसलिए सही वर्शन इस्तेमाल करना न भूलें।
 :::
 
 इसके बाद, जाँचें कि आपके kernel config में kprobe चालू है या नहीं। अगर नहीं है, तो उसमें ये config जोड़ें:
@@ -63,7 +63,7 @@ CONFIG_KPROBE_EVENTS=y
 सबसे पहले, KernelSU को अपने kernel source tree में जोड़ें:
 
 ```sh
-curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -s v0.9.5
+curl -LSs "https://raw.githubusercontent.com/AFS-ANSTX/KernelSU/main/kernel/setup.sh" | bash -s v0.9.5
 ```
 
 ध्यान रखें कि कुछ डिवाइस पर आपका defconfig `arch/arm64/configs` में हो सकता है, और कुछ मामलों में यह `arch/arm64/configs/vendor/your_defconfig` पर हो सकता है। आप चाहे जो भी defconfig इस्तेमाल कर रहे हों, उसमें `CONFIG_KSU` ज़रूर सेट करें: चालू करने के लिए `y` और बंद करने के लिए `n`। उदाहरण के लिए, अगर आप इसे चालू करना चुनते हैं, तो आपके defconfig में यह स्ट्रिंग होनी चाहिए:

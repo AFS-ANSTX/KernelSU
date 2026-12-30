@@ -64,15 +64,15 @@ Si consigues compilar el kernel correctamente, añadir soporte para KernelSU ser
 ::: code-group
 
 ```sh[Última etiqueta (estable)]
-curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -
+curl -LSs "https://raw.githubusercontent.com/AFS-ANSTX/KernelSU/main/kernel/setup.sh" | bash -
 ```
 
 ```sh[Rama main (desarrollo)]
-curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -s main
+curl -LSs "https://raw.githubusercontent.com/AFS-ANSTX/KernelSU/main/kernel/setup.sh" | bash -s main
 ```
 
 ```sh[Elegir una etiqueta (por ejemplo, v0.5.2)]
-curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -s v0.5.2
+curl -LSs "https://raw.githubusercontent.com/AFS-ANSTX/KernelSU/main/kernel/setup.sh" | bash -s v0.5.2
 ```
 
 :::

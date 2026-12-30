@@ -15,7 +15,7 @@ hero:
       link: /bn_BD/guide/what-is-kernelsu
     - theme: alt
       text: GitHub-এ দেখুন
-      link: https://github.com/tiann/KernelSU
+      link: https://github.com/AFS-ANSTX/KernelSU
 
 features:
   - title: Kernel-ভিত্তিক
