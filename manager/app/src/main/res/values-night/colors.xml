@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色模式：深底 + 浅色描边 -->
+    <color name="ic_launcher_background">#FF1E110D</color>
+    <color name="ic_launcher_foreground">#FFFFFFFF</color>
+    <color name="ic_splash_background">#FF1E110D</color>
+</resources>
