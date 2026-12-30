@@ -21,8 +21,8 @@ const llmsTxtTemplate = `# {title}
 ## Official links
 
 - Website: ${SITE_URL}
-- Source code: https://github.com/AFS-ANSTX/KernelSU
-- Downloads (manager APK, LKM and GKI images): https://github.com/AFS-ANSTX/KernelSU/releases
+- Source code: https://github.com/tiann/KernelSU
+- Downloads (manager APK, LKM and GKI images): https://github.com/tiann/KernelSU/releases
 - Telegram: https://t.me/KernelSU
 
 ## Table of Contents

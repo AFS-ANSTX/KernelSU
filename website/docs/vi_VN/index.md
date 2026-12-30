@@ -15,7 +15,7 @@ hero:
       link: /guide/what-is-kernelsu
     - theme: alt
       text: Xem trên GitHub
-      link: https://github.com/AFS-ANSTX/KernelSU
+      link: https://github.com/tiann/KernelSU
 
 features:
   - title: Dựa trên Kernel

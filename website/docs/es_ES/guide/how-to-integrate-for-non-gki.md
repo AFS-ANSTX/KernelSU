@@ -27,11 +27,11 @@ KernelSU usa kprobe para sus hooks del kernel. Si kprobe funciona de forma fiabl
 Primero, hay que añadir KernelSU al árbol de fuentes del kernel:
 
 ```sh
-curl -LSs "https://raw.githubusercontent.com/AFS-ANSTX/KernelSU/main/kernel/setup.sh" | bash -s v0.9.5
+curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -s v0.9.5
 ```
 
 ::: info
-[KernelSU 1.0 y las versiones posteriores ya no son compatibles con kernels no GKI](https://github.com/AFS-ANSTX/KernelSU/issues/1705). La última versión compatible es `v0.9.5`, así que hay que asegurarse de usar la versión correcta.
+[KernelSU 1.0 y las versiones posteriores ya no son compatibles con kernels no GKI](https://github.com/tiann/KernelSU/issues/1705). La última versión compatible es `v0.9.5`, así que hay que asegurarse de usar la versión correcta.
 :::
 
 A continuación, hay que comprobar si kprobe está activado en la configuración del kernel. Si no lo está, hay que añadirle estas opciones:
@@ -63,7 +63,7 @@ Si kprobe no funciona en el kernel, ya sea por un error upstream o porque el ker
 Primero, hay que añadir KernelSU al árbol de fuentes del kernel:
 
 ```sh
-curl -LSs "https://raw.githubusercontent.com/AFS-ANSTX/KernelSU/main/kernel/setup.sh" | bash -s v0.9.5
+curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -s v0.9.5
 ```
 
 Hay que tener en cuenta que, en algunos dispositivos, el defconfig puede encontrarse en `arch/arm64/configs` o, en otros casos, en `arch/arm64/configs/vendor/your_defconfig`. Sea cual sea el defconfig que se use, hay que asegurarse de definir `CONFIG_KSU` con `y` para activarlo o con `n` para desactivarlo. Por ejemplo, si se opta por activarlo, el defconfig debe contener la siguiente cadena:

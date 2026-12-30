@@ -10,7 +10,7 @@ KernelSU es una solución root para dispositivos Android GKI. Funciona en modo k
 
 La característica principal de KernelSU es que está **basado en el kernel**. KernelSU funciona en modo kernel, lo que le permite ofrecer una interfaz de kernel que nunca antes habíamos tenido. Por ejemplo, es posible añadir puntos de interrupción de hardware a cualquier proceso en modo kernel, acceder a la memoria física de cualquier proceso de forma invisible o interceptar cualquier llamada al sistema (syscall) dentro del espacio del kernel, entre otras funcionalidades.
 
-Además, KernelSU ofrece un [sistema de metamódulos](metamodule.md), una arquitectura conectable para la gestión de módulos. A diferencia de las soluciones root tradicionales, que integran la lógica de montaje en su núcleo, KernelSU la delega en los metamódulos. Esto permite instalar metamódulos como [meta-overlayfs](https://github.com/AFS-ANSTX/KernelSU/tree/main/userspace/meta-overlayfs) para aplicar modificaciones systemless a la partición `/system` y a otras particiones.
+Además, KernelSU ofrece un [sistema de metamódulos](metamodule.md), una arquitectura conectable para la gestión de módulos. A diferencia de las soluciones root tradicionales, que integran la lógica de montaje en su núcleo, KernelSU la delega en los metamódulos. Esto permite instalar metamódulos como [meta-overlayfs](https://github.com/tiann/KernelSU/tree/main/userspace/meta-overlayfs) para aplicar modificaciones systemless a la partición `/system` y a otras particiones.
 
 ## ¿Cómo usar KernelSU? {#how-to-use-kernelsu}
 

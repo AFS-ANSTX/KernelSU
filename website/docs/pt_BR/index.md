@@ -15,7 +15,7 @@ hero:
       link: /pt_BR/guide/what-is-kernelsu
     - theme: alt
       text: Ver no GitHub
-      link: https://github.com/AFS-ANSTX/KernelSU
+      link: https://github.com/tiann/KernelSU
 
 features:
   - title: Baseado em kernel

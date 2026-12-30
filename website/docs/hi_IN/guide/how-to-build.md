@@ -64,15 +64,15 @@ rm common/android/abi_gki_protected_exports_*
 ::: code-group
 
 ```sh[नवीनतम tag (stable)]
-curl -LSs "https://raw.githubusercontent.com/AFS-ANSTX/KernelSU/main/kernel/setup.sh" | bash -
+curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -
 ```
 
 ```sh[main branch (dev)]
-curl -LSs "https://raw.githubusercontent.com/AFS-ANSTX/KernelSU/main/kernel/setup.sh" | bash -s main
+curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -s main
 ```
 
 ```sh[कोई tag चुनें (जैसे v0.5.2)]
-curl -LSs "https://raw.githubusercontent.com/AFS-ANSTX/KernelSU/main/kernel/setup.sh" | bash -s v0.5.2
+curl -LSs "https://raw.githubusercontent.com/tiann/KernelSU/main/kernel/setup.sh" | bash -s v0.5.2
 ```
 
 :::

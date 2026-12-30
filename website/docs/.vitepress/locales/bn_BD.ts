@@ -18,7 +18,7 @@ export default defineConfig({
     },
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/AFS-ANSTX/KernelSU' }
+      { icon: 'github', link: 'https://github.com/tiann/KernelSU' }
     ],
 
     footer: {
@@ -27,7 +27,7 @@ export default defineConfig({
     },
 
     editLink: {
-        pattern: 'https://github.com/AFS-ANSTX/KernelSU/edit/main/website/docs/:path',
+        pattern: 'https://github.com/tiann/KernelSU/edit/main/website/docs/:path',
         text: 'GitHub-এ এই পেজটি এডিট করুন'
     }
   }
